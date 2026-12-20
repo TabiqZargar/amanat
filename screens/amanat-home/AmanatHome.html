@@ -1,0 +1,827 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>amanat. — A learning and wellbeing space rooted in Kashmir</title>
+  <meta name="description" content="Amanat is a Kashmir-rooted learning and wellbeing space for young people and women, offering career guidance, reflective workshops, and supportive conversations for personal growth.">
+  <meta name="theme-color" content="#AE1D54">
+  <meta property="og:title" content="amanat. — A learning and wellbeing space rooted in Kashmir">
+  <meta property="og:description" content="A Kashmir-rooted space for learning, reflection, and wellbeing — supporting young people and women through guidance, workshops, and honest conversation.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo.jpg">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="amanat. — A learning and wellbeing space rooted in Kashmir">
+  <meta name="twitter:description" content="A Kashmir-rooted space for learning, reflection, and wellbeing — supporting young people and women through guidance, workshops, and honest conversation.">
+  <meta name="twitter:image" content="assets/logo.jpg">
+  <link rel="icon" href="assets/logo.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="assets/logo.jpg">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'dusty-rose': '#F6568C',
+        'dusty-rose-tint': '#FFECEF',
+        'sage-tint': '#C0FFD8',
+        'light-primary': '#AE1D54',
+        'light-on-primary': '#FFEFF0',
+        'light-primary-container': '#FF7199',
+        'light-on-primary-container': '#4C001F',
+        'light-secondary': '#146844',
+        'light-on-secondary': '#CAFFDD',
+        'light-secondary-container': '#A2F1C2',
+        'light-on-secondary-container': '#005C3A',
+        'light-tertiary': '#AF1A57',
+        'light-on-tertiary': '#FFEFF1',
+        'light-tertiary-container': '#FF8EAD',
+        'light-on-tertiary-container': '#66002E',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF4F5',
+        'light-on-background': '#402830',
+        'light-surface': '#FFF4F5',
+        'light-surface-dim': '#FAC7D7',
+        'light-surface-bright': '#FFF4F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFECF0',
+        'light-surface-container': '#FFE0E9',
+        'light-surface-container-high': '#FFD9E4',
+        'light-surface-container-highest': '#FFD1DF',
+        'light-on-surface': '#402830',
+        'light-surface-variant': '#FFD1DF',
+        'light-on-surface-variant': '#71535D',
+        'light-outline': '#8E6E79',
+        'light-outline-variant': '#C7A4AF',
+        'light-inverse-surface': '#1B0810',
+        'light-inverse-on-surface': '#B6949F',
+        'light-inverse-primary': '#FC5C8D',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&amp;family=Poppins:wght@400;600&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0..1,0&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-light-surface kashmir-carpet-bg text-light-on-surface font-body antialiased selection:bg-light-surface-variant selection:text-light-primary">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="flex items-center gap-3 group focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-full">
+          <img src="assets/logo.jpg" alt="Amanat official emblem" width="44" height="44" decoding="async" fetchpriority="high" class="w-11 h-11 rounded-full object-cover border border-light-outline-variant shrink-0 transition-transform duration-state-change group-hover:scale-105">
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary tracking-tight">amanat.</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#about" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">About</a>
+          <a href="#programmes" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Programmes</a>
+          <a href="#series" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Three-Day Series</a>
+          <a href="#gatherings" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Gatherings</a>
+          <a href="#people" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Our People</a>
+          <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary hover:bg-light-tertiary hover:-translate-y-0.5 active:scale-[0.98] transition-all duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Say hello</span>
+          </a>
+        </nav>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <div id="mobile-menu" hidden class="lg:hidden border-t border-light-outline-variant bg-light-surface-container-low px-gutter-lg py-gutter-lg">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-md">
+          <a href="#about" data-nav="about" class="mobile-nav-link font-body text-body-md py-2 rounded-sm text-light-on-surface hover:text-light-primary">About Amanat</a>
+          <a href="#programmes" data-nav="programmes" class="mobile-nav-link font-body text-body-md py-2 rounded-sm text-light-on-surface hover:text-light-primary">Our Programmes</a>
+          <a href="#series" data-nav="series" class="mobile-nav-link font-body text-body-md py-2 rounded-sm text-light-on-surface hover:text-light-primary">Three-Day Speaker Series</a>
+          <a href="#gatherings" data-nav="gatherings" class="mobile-nav-link font-body text-body-md py-2 rounded-sm text-light-on-surface hover:text-light-primary">Previous Gatherings</a>
+          <a href="#people" data-nav="people" class="mobile-nav-link font-body text-body-md py-2 rounded-sm text-light-on-surface hover:text-light-primary">Our People</a>
+          <a href="#contact" class="mobile-nav-link inline-flex items-center justify-center px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg mt-2">Say hello</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="flex-1" tabindex="-1">
+
+      <!-- 1. Editorial Hero Section -->
+      <section id="top" class="py-section lg:py-section-lg border-b border-light-outline-variant scroll-mt-24">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg items-start">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="hero-enter-1 inline-flex items-center gap-gutter-sm px-3.5 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+              <span class="w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider">A learning space rooted in Kashmir.</span>
+            </span>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="hero-enter-2 font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+              A clearer next step.<br>Room to become.
+            </h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="hero-enter-3 font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Amanat brings young people closer to their possibilities—and creates a thoughtful, welcoming space for women to learn, reflect, and speak openly.
+            </p>
+
+            <div class="hero-enter-4 flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#programmes" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="group inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-light-primary text-light-on-primary hover:bg-light-tertiary hover:-translate-y-0.5 active:scale-[0.98] transition-all duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore our work</span>
+                <span class="material-symbols-outlined text-title-md transition-transform duration-state-change group-hover:translate-y-0.5" aria-hidden="true">arrow_downward</span>
+              </a>
+
+              <a href="#about" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container hover:border-light-primary/40 hover:-translate-y-0.5 active:scale-[0.98] transition-all duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">A little about Amanat</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 hero-enter-card">
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded-xl p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">KASHMIR &amp; BEYOND</span>
+                <span class="gentle-float inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-surface-container text-light-primary font-label text-label-sm">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">event</span>
+                  <span>Starts 20 December 2026</span>
+                </span>
+              </div>
+
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg lg:p-gutter-xl flex flex-col items-center text-center gap-gutter-md">
+                <div class="w-28 h-28 lg:w-32 lg:h-32 rounded-full p-1.5 bg-light-surface-container border border-light-outline-variant">
+                  <img src="assets/logo.jpg" alt="Amanat official pearl and ribbon emblem" width="448" height="448" decoding="async" fetchpriority="high" class="w-full h-full rounded-full object-cover">
+                </div>
+                <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface text-balance max-w-md">
+                  &#34;A thoughtful, welcoming space for women to learn, reflect, and speak openly.&#34;
+                </p>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                  Learning circles · Psychoeducation · Youth career guidance
+                </span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <a href="#programmes" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm hover:border-light-secondary/50 hover:-translate-y-0.5 transition-all duration-state-change">
+                  <div class="flex flex-col gap-0.5">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-secondary">For Youth</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Career &amp; school guidance</span>
+                  </div>
+                  <span class="material-symbols-outlined text-light-secondary text-title-md transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+                </a>
+
+                <a href="#series" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm hover:border-light-primary/50 hover:-translate-y-0.5 transition-all duration-state-change">
+                  <div class="flex flex-col gap-0.5">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-primary">For Women</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Three-day speaker series</span>
+                  </div>
+                  <span class="material-symbols-outlined text-light-primary text-title-md transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. About Amanat -->
+      <section id="about" class="scroll-mt-24 py-section lg:py-section-lg bg-light-surface-container-low kashmir-carpet-bg border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md reveal-on-scroll">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-primary">Amanat, in a few words</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+              Not a ready-made answer. A space to find yours.
+            </h2>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md max-w-prose reveal-on-scroll">
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty">
+                From Kashmir, Amanat works with young people navigating education and careers, and with women in the Valley and beyond exploring the questions shaping everyday life.
+              </p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                We bring practical guidance and open-hearted learning together—so people can make informed choices, build confidence, and explore mental wellbeing in their own time and in their own voice.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-sm">
+              <div class="reveal-on-scroll bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex items-start gap-gutter-md hover:-translate-y-0.5 hover:border-light-primary/40 transition-all duration-state-change">
+                <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0 mt-0.5" aria-hidden="true">auto_stories</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Thoughtful by design.</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Intentional, unhurried learning spaces built with care.</p>
+                </div>
+              </div>
+
+              <div class="reveal-on-scroll bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex items-start gap-gutter-md hover:-translate-y-0.5 hover:border-light-secondary/40 transition-all duration-state-change">
+                <span class="material-symbols-outlined text-light-secondary text-title-lg shrink-0 mt-0.5" aria-hidden="true">forum</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Grounded in conversation.</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Honest dialogue where every question is welcomed.</p>
+                </div>
+              </div>
+
+              <div class="reveal-on-scroll bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex items-start gap-gutter-md hover:-translate-y-0.5 hover:border-dusty-rose/40 transition-all duration-state-change">
+                <span class="material-symbols-outlined text-dusty-rose text-title-lg shrink-0 mt-0.5" aria-hidden="true">explore</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Open to every next chapter.</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Supporting students, mothers, professionals, and seekers.</p>
+                </div>
+              </div>
+
+              <div class="reveal-on-scroll bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex items-start gap-gutter-md hover:-translate-y-0.5 hover:border-light-primary/40 transition-all duration-state-change">
+                <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0 mt-0.5" aria-hidden="true">spa</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Rooted in Kashmir.</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Shaped by the warmth, resilience, and culture of the Valley.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Our Programmes -->
+      <section id="programmes" class="scroll-mt-24 py-section lg:py-section-lg border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl reveal-on-scroll">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-secondary">Two ways we show up</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+              Guidance for the road ahead.
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Different ages, different questions. Our work is structured around two distinct spaces—one for students stepping into their futures, and one for women navigating life&#39;s evolving chapters.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-stretch">
+            <!-- Programme Card 1: Students & Young People -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="reveal-on-scroll bg-light-surface-container-low border border-light-outline-variant rounded-xl overflow-hidden flex flex-col justify-between hover:-translate-y-1 hover:border-light-secondary/50 transition-all duration-surface-enter ease-surface-enter">
+              <div>
+                <div class="bg-light-secondary-container/60 border-b border-light-outline-variant px-gutter-lg lg:px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-sm">
+                  <span class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm uppercase tracking-wider">
+                    For Students &amp; Young People
+                  </span>
+                  <span class="w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-secondary shrink-0">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+                  </span>
+                </div>
+                <div class="p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-md">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+                    Career navigation, one conversation at a time.
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    One-on-one sessions and school workshops—including our ongoing career-navigation work with Foundation World School—helping students move forward with clarity.
+                  </p>
+                  <ul class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm pt-gutter-xs">
+                    <li class="flex items-center gap-gutter-sm font-body text-body-sm text-light-on-surface">
+                      <span class="material-symbols-outlined text-light-secondary text-title-md" aria-hidden="true">check_circle</span>
+                      <span>Career exploration.</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm font-body text-body-sm text-light-on-surface">
+                      <span class="material-symbols-outlined text-light-secondary text-title-md" aria-hidden="true">check_circle</span>
+                      <span>Application building.</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm font-body text-body-sm text-light-on-surface">
+                      <span class="material-symbols-outlined text-light-secondary text-title-md" aria-hidden="true">check_circle</span>
+                      <span>Decision-making.</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm font-body text-body-sm text-light-on-surface">
+                      <span class="material-symbols-outlined text-light-secondary text-title-md" aria-hidden="true">check_circle</span>
+                      <span>Individual guidance.</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <footer class="px-gutter-lg lg:px-gutter-xl pb-gutter-lg lg:pb-gutter-xl pt-gutter-md border-t border-light-outline-variant flex items-center justify-between">
+                <a href="#contact" class="group inline-flex items-center gap-gutter-sm font-label text-label-lg text-light-secondary hover:underline">
+                  <span data-design-text-token="label-lg">Ask about student sessions</span>
+                  <span class="material-symbols-outlined text-title-md transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Programme Card 2: For Women -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="reveal-on-scroll bg-light-surface-container-lowest border border-light-outline-variant rounded-xl overflow-hidden flex flex-col justify-between hover:-translate-y-1 hover:border-light-primary/50 transition-all duration-surface-enter ease-surface-enter">
+              <div>
+                <div class="bg-light-surface-container border-b border-light-outline-variant px-gutter-lg lg:px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-sm">
+                  <span class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm uppercase tracking-wider">
+                    For Women
+                  </span>
+                  <span class="w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-primary shrink-0">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">diversity_3</span>
+                  </span>
+                </div>
+                <div class="p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-md">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+                    Big life questions, held in good company.
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Curated workshop series and learning circles that bring psychoeducation, practical tools, and honest conversation to the realities of women&#39;s lives.
+                  </p>
+                  <ul class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm pt-gutter-xs">
+                    <li class="flex items-center gap-gutter-sm font-body text-body-sm text-light-on-surface">
+                      <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                      <span>Mental wellbeing and psychoeducation.</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm font-body text-body-sm text-light-on-surface">
+                      <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                      <span>Relationships and boundaries.</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm font-body text-body-sm text-light-on-surface">
+                      <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                      <span>Personal growth.</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm font-body text-body-sm text-light-on-surface">
+                      <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                      <span>Parenting.</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm font-body text-body-sm text-light-on-surface">
+                      <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                      <span>Career empowerment.</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm font-body text-body-sm text-light-on-surface">
+                      <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                      <span>Confidence and self-development.</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <footer class="px-gutter-lg lg:px-gutter-xl pb-gutter-lg lg:pb-gutter-xl pt-gutter-md border-t border-light-outline-variant flex items-center justify-between">
+                <a href="#series" class="group inline-flex items-center gap-gutter-sm font-label text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">Explore the speaker series</span>
+                  <span class="material-symbols-outlined text-title-md transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Featured Three-Day Speaker Programme -->
+      <section id="series" class="scroll-mt-24 py-section lg:py-section-lg bg-light-surface-container-low kashmir-carpet-bg border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-primary">Featured Three-Day Programme · Starts 20 December 2026</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+                A curated women&#39;s learning &amp; wellbeing series.
+              </h2>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant max-w-md text-pretty">
+              Three days of thoughtful conversation, psychoeducation, and reflection—beginning 20 December 2026 with our guest speakers and facilitators.
+            </p>
+          </div>
+
+          <!-- Day 01: Especially Prominent Lead Card -->
+          <article data-component-id="card-featured" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border-2 border-light-primary rounded-xl p-gutter-lg lg:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-5">
+              <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-sm">
+                <img src="assets/series-day-1.jpg" alt="Day 01 Guest Speaker — Dr Sreelatha S Narayanan" width="720" height="960" loading="lazy" decoding="async" class="w-full aspect-[3/4] object-cover object-top rounded-md">
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-light-surface-variant text-light-primary">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider">Day 01 · Series Opening</span>
+                </span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant px-3 py-1 rounded-full bg-light-surface-container">
+                  Starts 20 December 2026
+                </span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-secondary">Guest Speaker</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+                  Dr Sreelatha S Narayanan
+                </h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                  PhD, Department of Psychology, University of Delhi · Assistant Professor, Department of Psychology, CHRIST (Deemed to be University), Delhi NCR
+                </p>
+              </div>
+
+              <div class="border-t border-light-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Also Featuring</span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Opening the series on 20 December 2026 alongside Amanat co-owner Shazia Khan, bringing academic psychology and lived wisdom into an open, welcoming conversation.
+                </p>
+              </div>
+
+              <div class="pt-gutter-xs">
+                <a href="#contact" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="group inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary hover:bg-light-tertiary hover:-translate-y-0.5 active:scale-[0.98] transition-all duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Register interest for Day 01</span>
+                  <span class="material-symbols-outlined text-title-md transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Day 02 & Day 03: Matching Speaker Cards with Supplied Portraits & Details -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+            <!-- Day 02 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="reveal-on-scroll bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg justify-between hover:-translate-y-1 hover:border-light-primary/40 transition-all duration-surface-enter ease-surface-enter">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <span class="inline-flex items-center px-3 py-1 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm uppercase tracking-wider">
+                    Day 02 · Guest Speakers
+                  </span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">
+                    Following Day 01 · Dec 2026
+                  </span>
+                </div>
+
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-sm">
+                  <img src="assets/series-day-2.jpg" alt="Day 02 Guest Speakers — Azka Wafai and Mahpara Riyaz" width="720" height="960" loading="lazy" decoding="async" class="w-full aspect-[3/4] object-cover object-top rounded-md">
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">
+                    Azka Wafai &amp; Mahpara Riyaz
+                  </h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    <strong>Azka Wafai:</strong> Licensed Counsellor (LKM - Lembaga Kaunselor Malaysia), Taylor&#39;s University.
+                  </p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    <strong>Mahpara Riyaz:</strong> Masters in Counselling, aspiring licensed counsellor, personal development and overall growth, Taylor&#39;s University.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Day 03 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg justify-between">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <span class="inline-flex items-center px-3 py-1 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm uppercase tracking-wider">
+                    Day 03 · Guest Speaker
+                  </span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">
+                    20 December 2026 · 1:00–2:00 PM IST
+                  </span>
+                </div>
+
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-sm">
+                  <img src="assets/series-day-3.jpg" alt="Day 03 Guest Speaker — Rasia Kashani on the Art of Solitude and Healthy Socialising" width="720" height="960" loading="lazy" decoding="async" class="w-full aspect-[3/4] object-cover object-top rounded-md">
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">
+                    Rasia Kashani
+                  </h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    Psychologist at Corporate · APA Membership 2025 · Previously Counselling Psychologist at CMHS Kashmir
+                  </p>
+                </div>
+
+                <div class="border-t border-light-outline-variant pt-gutter-md flex flex-col gap-gutter-xs">
+                  <h4 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">
+                    On the Art of Solitude and Healthy Socialising
+                  </h4>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    20 December 2026, 1:00 p.m.–2:00 p.m. IST — exploring the space we need for ourselves, the connections we choose, and how to make room for both.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Previous Gatherings (Editorial Archive) -->
+      <section id="gatherings" class="scroll-mt-24 py-section lg:py-section-lg border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-secondary">Previous Gatherings · Archive</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+              Conversations that stay with you.
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              A look back at Amanat&#39;s workshops and learning circles bringing women together for thoughtful psychoeducation and honest dialogue.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-xl items-stretch">
+            <!-- Gathering 1 -->
+            <article data-component-id="card-archive" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="assets/gathering-shazia.jpg" alt="Amanat workshop poster: Daily habits to preserve self worth with Shazia Khan" width="720" height="960" loading="lazy" decoding="async" class="w-full aspect-[3/4] object-cover">
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">20 OCTOBER 2026</span>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface text-balance">
+                    Keeping Yourself Mentally Fit
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    A conversation about the importance of education for women, career awareness, and finding a path that fits—because there is no single stream for everyone.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-md border-t border-light-outline-variant">
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">
+                  <span class="font-bold">Facilitated by:</span> Shazia Khan
+                </p>
+              </footer>
+            </article>
+
+            <!-- Gathering 2 -->
+            <article data-component-id="card-archive" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="grid grid-cols-2 gap-1 bg-light-surface-container">
+                  <img src="assets/series-day-1.jpg" alt="Boundaries workshop Day 1 speaker Dr Sreelatha S Narayanan" width="720" height="960" loading="lazy" decoding="async" class="w-full aspect-[3/4] object-cover object-top">
+                  <img src="assets/series-day-2.jpg" alt="Boundaries workshop Day 2 speakers Azka Wafai and Mahpara Riyaz" width="720" height="960" loading="lazy" decoding="async" class="w-full aspect-[3/4] object-cover object-top">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">03–04 NOVEMBER 2026</span>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface text-balance">
+                    Boundaries &amp; Learning to Say No
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Two days to understand personal boundaries, practise saying no with care, and make more room for choices that feel right.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-md border-t border-light-outline-variant">
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">
+                  <span class="font-bold">Facilitated by:</span> Dr Sreelatha S Narayanan, Azka Wafai &amp; Mahpara Riyaz
+                </p>
+              </footer>
+            </article>
+
+            <!-- Gathering 3 -->
+            <article data-component-id="card-archive" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="assets/series-day-3.jpg" alt="Amanat workshop poster: On the Art of Solitude and Healthy Socialising with Rasia Kashani" width="720" height="960" loading="lazy" decoding="async" class="w-full aspect-[3/4] object-cover object-top">
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">20 DECEMBER 2026 · 1:00–2:00 PM IST</span>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface text-balance">
+                    On the Art of Solitude &amp; Healthy Socialising
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    A conversation about the space we need for ourselves, the connections we choose, and how to make room for both.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-md border-t border-light-outline-variant">
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">
+                  <span class="font-bold">Facilitated by:</span> Rasia Kashani
+                </p>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Our People -->
+      <section id="people" class="scroll-mt-24 py-section lg:py-section-lg bg-light-surface-container-low kashmir-carpet-bg border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-primary">The people behind the conversations</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+              Experience meets an open door.
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Amanat is built by people who care deeply about thoughtful growth, shared knowledge, and better questions.
+            </p>
+          </div>
+
+          <!-- Co-owners -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <div class="w-14 h-14 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                  <span data-design-text-token="headline-sm" class="font-headline text-headline-sm">BS</span>
+                </div>
+                <div>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-secondary">Co-owner · Regional Educational Strategist</span>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Bareerah Sharief</h3>
+                </div>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                First-year BSc Psychology student (Research &amp; Honours) at Christ (Deemed to be University), Delhi NCR; owner of Itminan Kashmir.
+              </p>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <div class="w-14 h-14 rounded-full bg-light-surface-variant text-light-primary flex items-center justify-center shrink-0">
+                  <span data-design-text-token="headline-sm" class="font-headline text-headline-sm">SK</span>
+                </div>
+                <div>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-primary">Co-owner · Strategic Alliances &amp; Institutional Growth</span>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Shazia Khan</h3>
+                </div>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Founder of dDaksha Delhi, with 22+ years of experience across GE and Wipro.
+              </p>
+            </article>
+          </div>
+
+          <!-- Workshop Facilitators & Guest Speakers -->
+          <div class="flex flex-col gap-gutter-md pt-gutter-md">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">
+                Workshop Facilitators &amp; Guest Speakers
+              </h3>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Knowledge shared with care</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+              <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                <h4 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Dr Sreelatha S Narayanan</h4>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">PhD, University of Delhi · Assistant Professor, CHRIST (Deemed to be University), Delhi NCR</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-gutter-xs">Facilitated Day 1 of the Boundaries &amp; Learning to Say No workshop.</p>
+              </article>
+
+              <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                <h4 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Azka Wafai</h4>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">Licensed Counsellor (LKM Malaysia) · MA Counselling Psychology, Taylor&#39;s University</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-gutter-xs">Facilitated Day 2 of the Boundaries &amp; Learning to Say No workshop.</p>
+              </article>
+
+              <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                <h4 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Mahpara Riyaz</h4>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">MA Counselling Psychology, Taylor&#39;s University, Malaysia</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-gutter-xs">Co-facilitated Day 2 of the Boundaries workshop, focusing on personal development and growth.</p>
+              </article>
+
+              <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                <h4 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Rasia Kashani</h4>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">Corporate Psychologist · APA Membership 2025 · Formerly CMHS Kashmir</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-gutter-xs">Facilitator for On the Art of Solitude and Healthy Socialising.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Contact Section -->
+      <section id="contact" class="scroll-mt-24 py-section lg:py-section-lg bg-light-primary kashmir-carpet-bg-dark text-light-on-primary">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md reveal-on-scroll">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-on-primary">Start with a conversation</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-primary text-balance">
+              Something on your mind? There&#39;s room for it here.
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-primary max-w-prose text-pretty">
+              For questions about student sessions, women&#39;s workshops, school collaborations, or joining an upcoming Amanat circle, reach us directly.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5 reveal-on-scroll bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant rounded-xl p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Send a message</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">We read every message with care. Share as much or as little as feels comfortable.</p>
+            </div>
+
+            <form id="contact-form" class="flex flex-col gap-gutter-md" novalidate data-web3forms-key="__WEB3FORMS_ACCESS_KEY__">
+              <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <input type="hidden" name="subject" value="New inquiry from the Amanat website">
+
+              <div class="flex flex-col gap-1.5">
+                <label for="contact-name" class="font-label text-label-lg text-light-on-surface">Full name <span class="text-light-primary" aria-hidden="true">*</span><span class="sr-only">(required)</span></label>
+                <input id="contact-name" name="name" type="text" autocomplete="name" required aria-required="true" aria-describedby="error-name" class="field-input" placeholder="Your name">
+                <p id="error-name" class="field-error" data-error-for="name" aria-live="polite"></p>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="contact-email" class="font-label text-label-lg text-light-on-surface">Email address <span class="text-light-primary" aria-hidden="true">*</span><span class="sr-only">(required)</span></label>
+                <input id="contact-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-required="true" aria-describedby="error-email" class="field-input" placeholder="you@example.com">
+                <p id="error-email" class="field-error" data-error-for="email" aria-live="polite"></p>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="contact-subject" class="font-label text-label-lg text-light-on-surface">Reason for contacting <span class="font-body text-body-sm text-light-on-surface-variant">(optional)</span></label>
+                <select id="contact-subject" name="reason" class="field-input">
+                  <option value="">Choose a topic</option>
+                  <option value="Student career guidance">Student career guidance</option>
+                  <option value="Women’s workshop or circle">Women’s workshop or circle</option>
+                  <option value="School collaboration">School collaboration</option>
+                  <option value="Upcoming programme">Upcoming programme</option>
+                  <option value="General inquiry">General inquiry</option>
+                </select>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="contact-message" class="font-label text-label-lg text-light-on-surface">Message <span class="text-light-primary" aria-hidden="true">*</span><span class="sr-only">(required)</span></label>
+                <textarea id="contact-message" name="message" rows="5" required aria-required="true" aria-describedby="error-message" class="field-input resize-y min-h-[140px]" placeholder="How can Amanat support you?"></textarea>
+                <p id="error-message" class="field-error" data-error-for="message" aria-live="polite"></p>
+              </div>
+
+              <div id="form-status" class="form-status" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+
+              <button id="contact-submit" type="submit" class="group w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-light-primary text-light-on-primary hover:bg-light-tertiary hover:-translate-y-0.5 active:scale-[0.98] disabled:opacity-70 disabled:pointer-events-none transition-all duration-state-change">
+                <span id="contact-submit-label" data-design-text-token="label-lg" class="font-label text-label-lg">Send message</span>
+                <span class="material-symbols-outlined text-title-md transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </button>
+
+              <p class="font-body text-body-sm text-light-on-surface-variant">Prefer email? Write to <a href="mailto:amanat.kashmir.official@gmail.com" class="text-light-primary underline underline-offset-2 hover:no-underline">amanat.kashmir.official@gmail.com</a>.</p>
+            </form>
+
+            <div class="border-t border-light-outline-variant pt-gutter-md flex flex-col gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Call Amanat</span>
+                <a href="tel:9906958797" class="inline-flex items-center gap-gutter-sm font-headline text-headline-sm text-light-primary hover:underline">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  <span class="tabular-nums">9906958797</span>
+                </a>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Email Amanat</span>
+                <a href="mailto:amanat.kashmir.official@gmail.com" class="inline-flex items-center gap-gutter-sm font-body text-body-sm text-light-primary hover:underline break-all">
+                  <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">mail</span>
+                  <span>amanat.kashmir.official@gmail.com</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <img src="assets/logo.jpg" alt="Amanat emblem" width="40" height="40" loading="lazy" decoding="async" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant shrink-0">
+          <div>
+            <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary">amanat.</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">A space to learn, reflect, and find a way forward.</p>
+          </div>
+        </div>
+
+        <div class="flex flex-col md:items-end gap-gutter-xs">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+            Rooted in Kashmir · Learning, psychoeducation, and wellbeing initiative.
+          </p>
+          <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">
+            © 2026 AMANAT · <a href="#top" class="hover:text-light-primary underline underline-offset-2 rounded-sm">Back to top</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <script src="script.js" defer></script>
+
+
+</body></html>
